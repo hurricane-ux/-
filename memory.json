@@ -1,0 +1,84 @@
+{
+    "conversations": [
+        {
+            "role": "user",
+            "content": "在干嘛"
+        },
+        {
+            "role": "agent",
+            "content": "出错了: HTTPSConnectionPool(host='api.deepseek.com', port=443): Max retries exceeded with url: /chat/completions (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='127.0.0.1', port=55355): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。\")))"
+        },
+        {
+            "role": "user",
+            "content": "在干嘛"
+        },
+        {
+            "role": "agent",
+            "content": "出错了: HTTPSConnectionPool(host='api.deepseek.com', port=443): Max retries exceeded with url: /chat/completions (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='127.0.0.1', port=55355): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。\")))"
+        },
+        {
+            "role": "user",
+            "content": "在干嘛"
+        },
+        {
+            "role": "agent",
+            "content": "出错了: HTTPSConnectionPool(host='api.deepseek.com', port=443): Max retries exceeded with url: /chat/completions (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='127.0.0.1', port=55355): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。\")))"
+        },
+        {
+            "role": "user",
+            "content": "我是谁"
+        },
+        {
+            "role": "agent",
+            "content": "出错了: HTTPSConnectionPool(host='api.deepseek.com', port=443): Max retries exceeded with url: /chat/completions (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='127.0.0.1', port=55355): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。\")))"
+        },
+        {
+            "role": "user",
+            "content": "你好，测试一下"
+        },
+        {
+            "role": "agent",
+            "content": "你好！测试收到，一切正常 😊 有什么我可以帮你的吗？"
+        },
+        {
+            "role": "user",
+            "content": "我是谁"
+        },
+        {
+            "role": "agent",
+            "content": "你之前告诉我，你叫**余大少爷**。😊\n\n不过说明一下：我们每次对话开始时，我并不会自动保留之前的聊天记录，所以这次是凭你早前在这段对话里说过的名字来回答的。如果记错了，欢迎纠正～"
+        },
+        {
+            "role": "user",
+            "content": "那你什么时候会保存"
+        },
+        {
+            "role": "agent",
+            "content": "好问题，我分两点说清楚：\n\n**1. 对话记录（聊天历史）**\n- 在**同一次对话/会话**里，我能看到之前说过的话（比如这次对话里你告诉我你叫\"余大少爷\"）。\n- 但**新开一个对话**时，我通常不会自动带上之前的记录，除非平台的记忆功能把信息带过来。\n- 具体保存多久、是否持久保存，取决于你所用的**平台/产品设置**，不是我能控制的。\n\n**2. 我的\"记忆\"能力**\n- 我本身不会永久记住用户信息，除非产品提供了\"记忆\"功能并明确启用。\n- 所以更稳妥的做法是：需要我记住的信息，在对话中告诉我，或依赖平台的记忆设置。\n\n简单说：**同一次对话内我记得；跨对话是否记得，取决于平台。** 你可以查一下当前应用的隐私/记忆设置来确认。需要我帮你梳理怎么查吗？"
+        },
+        {
+            "role": "user",
+            "content": "帮我查一下杭州的天气"
+        },
+        {
+            "role": "agent",
+            "content": "我没法直接联网查实时天气（当前环境不具备联网工具），所以拿不到此刻杭州的准确数据。\n\n不过可以给你几个快速自查的办法：\n\n- **手机自带天气**：直接看定位到杭州的天气卡片，最方便。\n- **中国天气网**（weather.com.cn）：官方数据，搜\"杭州\"即可。\n- **天气类 App**：如墨迹天气、彩云天气，能看逐小时和降水雷达。\n\n如果你告诉我大概想了解什么（今天出行、穿衣、还是未来几天），我可以帮你分析该关注哪些指标，或者你把查到的数据发我，我帮你解读。"
+        },
+        {
+            "role": "user",
+            "content": "我在你的记忆里设置了保留20条记忆啊"
+        },
+        {
+            "role": "agent",
+            "content": "你说得对，我这边需要澄清一下，避免让你产生误解：\n\n**我本身没有\"读取你设置\"的能力。** 我能看到的只有**当前这次对话里的内容**。你提到的\"保留20条记忆\"是**你所使用平台的记忆功能设置**，那是平台层面的机制，不是我能主动查询或确认的东西。\n\n换句话说：\n- 如果平台确实把记忆信息注入到我的上下文里，我就能看到并使用；\n- 但**我看不到设置本身**，也无法验证\"20条\"是否生效；\n- 如果记忆没被带进来，我就会表现得\"不记得\"。\n\n所以最靠谱的判断方式是：**换个新对话，问我一个只有记忆里才有的信息**，看我还答不答得上来——这能直接测试平台的记忆功能是否生效，而不是靠我这边\"感觉\"。\n\n如果你愿意，也可以把你想让我记住的内容直接在这次对话里告诉我，我至少在当前会话内会用到。"
+        },
+        {
+            "role": "user",
+            "content": "weather"
+        },
+        {
+            "role": "agent",
+            "content": "我没法联网查实时天气，所以给不了此刻杭州的准确数据。\n\n你可以快速自查：\n- **手机自带天气**（定位杭州最准）\n- **中国天气网** weather.com.cn\n- **墨迹/彩云天气** App（看逐小时、降水雷达）\n\n如果你把查到的天气数据发给我，我可以帮你解读（穿衣、出行、要不要带伞等）。或者告诉我你关心的是今天还是未来几天，我帮你分析该看哪些指标。"
+        }
+    ]
+}
