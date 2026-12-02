@@ -11,6 +11,11 @@ __pycache__/
 env.py
 .env
 
+# 练习/测试文件（不需要上传）
+test_env.py
+practice.py
+addtion.py
+
 # 系统文件
 .DS_Store
 Thumbs.db
